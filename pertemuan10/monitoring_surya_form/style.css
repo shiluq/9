@@ -1,0 +1,13 @@
+body{font-family:Arial,sans-serif;margin:24px;color:#111827}
+nav{display:flex;gap:16px;align-items:center;border-bottom:1px solid #d1d5db;padding-bottom:10px}
+nav form{margin-left:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid #d1d5db;padding:6px 8px;text-align:left}
+th{background:#1f2937;color:#fff}
+.kotak{background:#f3f4f6;padding:12px;display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.isian{max-width:420px;display:flex;flex-direction:column;gap:10px}
+.isian>label{display:flex;flex-direction:column;gap:4px}
+fieldset label{display:block}
+input,select,button{padding:6px}
+small,.gagal{color:#dc2626}
+.ok{background:#dcfce7;color:#166534;padding:10px}
