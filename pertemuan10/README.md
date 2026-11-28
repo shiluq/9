@@ -1,6 +1,6 @@
 # Monitoring Panel Surya
 
-Modul logika PHP untuk **Tugas Proyek Kelompok Pertemuan 10** - Pemrograman Web,
+Modul logika PHP untuk **Tugas Proyek Pertemuan 10** - Pemrograman Web,
 S1 Teknik Elektro, Universitas Tidar.
 
 Halaman ini menampilkan data monitoring panel surya (tegangan, arus, jam
@@ -14,7 +14,7 @@ maksimum/minimum, serta jumlah panel OPTIMAL.
 
 ```
 pertemuan10/
-├── monitoring_surya.php                      # modul utama
+├── monitoring_surya.php                      # modul    utama
 ├── README.md                                 # berkas ini
 └── PWEB10_KelXX_MonitoringPanelSurya.pdf     # laporan singkat untuk LMS
 ```
@@ -95,10 +95,9 @@ masuknya yang dialihkan.
 
 | No | Nama | NIM | Peran |
 |----|------|-----|-------|
-| 1  | *(ketua)* | ... | Koordinator & integrasi repo |
-| 2  | Shiluq (Ashif Alfaruq) | 2340501135 | Logika PHP & fungsi |
-| 3  | *(anggota)* | ... | Data dummy & tampilan tabel |
-| 4  | *(anggota)* | ... | Pengujian & dokumentasi |
+| 1  | Shiluq (Ashif Alfaruq) | 2340501135 | Logika PHP & fungsi |
+| 2  | *(anggota)* | ... | ... |
+| 3  | *(anggota)* | ... | ... |
 
 ---
 
